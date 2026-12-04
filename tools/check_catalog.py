@@ -19,4 +19,8 @@ for row in rows:
 Path("catalog-check.json").write_text(json.dumps(out,ensure_ascii=False,indent=2))
 from collections import Counter
 print(Counter(x["status"] for x in out))
+print("HTTP status breakdown:", Counter(x.get("http") for x in out if "http" in x))
+for x in out:
+    if x["status"] != "metadata_available":
+        print("REVIEW", x["videoId"], x.get("http", x.get("error")), x["name"])
 print("Metadata availability does not establish regional playback, rights or full-film status.")
