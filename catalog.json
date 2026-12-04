@@ -2607,5 +2607,29 @@
     "source": "Filmová klasika – Národní filmový archiv",
     "genre": "Krimi",
     "reviewed": true
+  },
+  {
+    "id": "nfa-QnmCruYlC5I",
+    "name": "Freonový duch",
+    "videoId": "QnmCruYlC5I",
+    "genre": "Rozprávky",
+    "description": "1990 · Moderná rozprávka o duchoch a ochrane prírody. Celý film podľa zdroja.",
+    "lang": "CZ",
+    "audioLanguage": "CZ",
+    "audioEvidence": "Original Czech film; official full film listing; audio not tested",
+    "source": "Filmová klasika – Národní filmový archiv",
+    "reviewed": true
+  },
+  {
+    "id": "nfa-gWU9sWiID6U",
+    "name": "Transit Carlsbad",
+    "videoId": "gWU9sWiID6U",
+    "genre": "Krimi",
+    "description": "1966 · 94 min · Špionážna dráma z Karlových Varov. Celý film podľa zdroja.",
+    "lang": "CZ",
+    "audioLanguage": "CZ",
+    "audioEvidence": "Original Czech film; official full film listing; audio not tested",
+    "source": "Filmová klasika – Národní filmový archiv",
+    "reviewed": true
   }
 ]
