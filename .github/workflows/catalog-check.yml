@@ -6,6 +6,8 @@ on:
   push:
     paths:
       - '.github/workflows/catalog-check.yml'
+      - 'catalog.json'
+      - 'tools/check_catalog.py'
 permissions:
   contents: read
 jobs:
