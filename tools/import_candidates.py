@@ -2,6 +2,7 @@
 import json, subprocess, re
 from pathlib import Path
 sources=[
+ ("SK/CZ","https://www.youtube.com/channel/UCUGBmlamqWStrufT9HIe9HQ/videos"),
  ("HU","https://www.youtube.com/channel/UC7BjMORV-t4J0BNnwilqqHQ/videos"),
  ("CZ","https://www.youtube.com/channel/UCv0W5cceRN1yunMx4p44OgQ/videos"),
  ("CZ","https://www.youtube.com/channel/UCYaOg_rguYLsHrz2IjlvnGQ/videos"),
