@@ -1098,5 +1098,75 @@
     "source": "Filmová klasika – NFA",
     "description": "1963 · 130 min · Celý film podľa názvu oficiálneho videa.",
     "reviewed": true
+  },
+  {
+    "id": "aqs-8h4ZM_Z-k_k",
+    "name": "Miluji tě modře",
+    "lang": "CZ",
+    "genre": "Komédie",
+    "source": "FILMY ČESKY A SLOVENSKY",
+    "description": "86 min · Celý film podľa názvu videa poskytovateľa. Prehrávanie a jazyk zvuku treba overiť.",
+    "videoId": "8h4ZM_Z-k_k",
+    "reviewed": true
+  },
+  {
+    "id": "aqs-VbjCVx8-HhY",
+    "name": "Lesní vrah",
+    "lang": "CZ",
+    "genre": "Krimi",
+    "source": "FILMY ČESKY A SLOVENSKY",
+    "description": "78 min · Celý film podľa názvu videa poskytovateľa. Prehrávanie a jazyk zvuku treba overiť.",
+    "videoId": "VbjCVx8-HhY",
+    "reviewed": true
+  },
+  {
+    "id": "aqs-dcggtls7xrQ",
+    "name": "Veľký rešpekt",
+    "lang": "SK",
+    "genre": "Komédie",
+    "source": "FILMY ČESKY A SLOVENSKY",
+    "description": "79 min · Celý film podľa názvu videa poskytovateľa. Prehrávanie a jazyk zvuku treba overiť.",
+    "videoId": "dcggtls7xrQ",
+    "reviewed": true
+  },
+  {
+    "id": "aqs-8ddHWXHP8pQ",
+    "name": "Tak zle, ako sa len dá",
+    "lang": "SK",
+    "genre": "Drámy",
+    "source": "FILMY ČESKY A SLOVENSKY",
+    "description": "79 min · Celý film podľa názvu videa poskytovateľa. Prehrávanie a jazyk zvuku treba overiť.",
+    "videoId": "8ddHWXHP8pQ",
+    "reviewed": true
+  },
+  {
+    "id": "aqs-Ae5rNfWsqLg",
+    "name": "Tři bratři",
+    "lang": "CZ",
+    "genre": "Rozprávky",
+    "source": "FILMY ČESKY A SLOVENSKY",
+    "description": "88 min · Celý film podľa názvu videa poskytovateľa. Prehrávanie a jazyk zvuku treba overiť.",
+    "videoId": "Ae5rNfWsqLg",
+    "reviewed": true
+  },
+  {
+    "id": "aqs-VxeUdpJvvCo",
+    "name": "Po strništi bos",
+    "lang": "CZ",
+    "genre": "Drámy",
+    "source": "FILMY ČESKY A SLOVENSKY",
+    "description": "107 min · Celý film podľa názvu videa poskytovateľa. Prehrávanie a jazyk zvuku treba overiť.",
+    "videoId": "VxeUdpJvvCo",
+    "reviewed": true
+  },
+  {
+    "id": "aqs-XhkCudi4imM",
+    "name": "Jedna kočka za druhou",
+    "lang": "CZ",
+    "genre": "Komédie",
+    "source": "FILMY ČESKY A SLOVENSKY",
+    "description": "90 min · Celý film podľa názvu videa poskytovateľa. Prehrávanie a jazyk zvuku treba overiť.",
+    "videoId": "XhkCudi4imM",
+    "reviewed": true
   }
 ]
