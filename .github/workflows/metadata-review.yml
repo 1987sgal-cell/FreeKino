@@ -1,0 +1,24 @@
+name: Film metadata review
+on:
+  workflow_dispatch:
+  push:
+    paths:
+      - 'tools/find_metadata.py'
+      - '.github/workflows/metadata-review.yml'
+permissions:
+  contents: read
+jobs:
+  discover:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: python tools/find_metadata.py
+      - uses: actions/upload-artifact@v4
+        with:
+          name: metadata-candidates
+          path: metadata-candidates.json
+          retention-days: 7
