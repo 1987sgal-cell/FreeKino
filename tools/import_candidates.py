@@ -27,3 +27,11 @@ print("Candidate categories:", Counter((x["sourceLanguage"],x["category"]) for x
 if not rows: raise RuntimeError("No candidates retrieved")
 Path("catalog-candidates.json").write_text(json.dumps(rows,ensure_ascii=False,indent=2),encoding="utf-8")
 print(len(rows),"candidates; manual rights, language and full-length review required")
+
+existing=json.loads(Path("catalog.json").read_text(encoding="utf-8"))
+known={x.get("videoId") for x in existing}
+queue=[x for x in rows if x["category"]=="long_video" and x["videoId"] not in known]
+Path("review-queue.json").write_text(json.dumps(queue,ensure_ascii=False,indent=2),encoding="utf-8")
+print("New review candidates:",len(queue))
+for x in queue:
+    print("REVIEW",x["sourceLanguage"],x["videoId"],x["duration"],x["name"].replace("\\n"," ")[:180])
