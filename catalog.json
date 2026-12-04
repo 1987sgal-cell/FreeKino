@@ -2583,5 +2583,29 @@
     "videoId": "8pF4zKFYo1w",
     "description": "1979 · Celý film v maďarčine podľa overeného kanála Jesus.net. Príbeh podľa Lukášovho evanjelia. Prehrávanie na Slovensku neoverené.",
     "reviewed": true
+  },
+  {
+    "id": "nfa-Iw2jhWuAyAk",
+    "name": "Druhý tah pěšcem",
+    "videoId": "Iw2jhWuAyAk",
+    "description": "1984 · Špionážna dráma, celý film.",
+    "lang": "CZ",
+    "audioLanguage": "CZ",
+    "audioEvidence": "Original Czech film, official NFA upload; playback not independently tested",
+    "source": "Filmová klasika – Národní filmový archiv",
+    "genre": "Krimi",
+    "reviewed": true
+  },
+  {
+    "id": "nfa-S2y15p-Uvjo",
+    "name": "Zločin v šantánu",
+    "videoId": "S2y15p-Uvjo",
+    "description": "1968 · Hudobná kriminálna komédia, celý film.",
+    "lang": "CZ",
+    "audioLanguage": "CZ",
+    "audioEvidence": "Original Czech film, official NFA upload; playback not independently tested",
+    "source": "Filmová klasika – Národní filmový archiv",
+    "genre": "Krimi",
+    "reviewed": true
   }
 ]
