@@ -6,7 +6,7 @@ results=[]
 import unicodedata
 def norm(s):
     return "".join(c for c in unicodedata.normalize("NFKD",s.casefold()) if c.isalnum() and not unicodedata.combining(c))
-for t in catalog[:60]:
+for t in catalog:
     lang={"SK":"sk","CZ":"cs","HU":"hu"}.get(t.get("lang"),"sk")
     params=dict(action="wbsearchentities",search=t["name"],language=lang,format="json",limit=5)
     try:
@@ -29,5 +29,6 @@ for t in catalog[:60]:
 Path("metadata-candidates.json").write_text(json.dumps(results,ensure_ascii=False,indent=2))
 print("Processed:",len(results))
 print("With candidates:",sum(bool(x["candidates"]) for x in results))
+print("Unique priority matches:",sum(sum(c["priority"] for c in x["candidates"])==1 for x in results))
 for row in results:
     print("CANDIDATE",json.dumps(row,ensure_ascii=False))
