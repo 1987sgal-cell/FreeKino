@@ -1,1 +1,38 @@
-{}
+{
+  "nfa-krakatit": {
+    "id": "Q6435916",
+    "label": "Krakatit",
+    "summary": "Rok: 1948 · Réžia: Otakar Vávra",
+    "reviewed": true
+  },
+  "nfa-m6amq8ZtjiA": {
+    "id": "Q7131951",
+    "label": "Pantáta Bezoušek",
+    "summary": "Rok: 1941 · Réžia: Jiří Slavíček",
+    "reviewed": true
+  },
+  "nfa-0f7vUH9ccPE": {
+    "id": "Q19364270",
+    "label": "Kouzelný dům",
+    "summary": "Rok: 1939 · Réžia: Otakar Vávra",
+    "reviewed": true
+  },
+  "nfa-heyU-g9MwVA": {
+    "id": "Q7540204",
+    "label": "Slečna od vody",
+    "summary": "Rok: 1959 · Réžia: Bořivoj Zeman",
+    "reviewed": true
+  },
+  "nfa-t14T6Ux4jF0": {
+    "id": "Q7672791",
+    "label": "Ta chvíle, ten okamžik",
+    "summary": "Rok: 1981 · Réžia: Jiří Sequens",
+    "reviewed": true
+  },
+  "nfa-v8fcjFanyVQ": {
+    "id": "Q10825443",
+    "label": "Anička jde do školy",
+    "summary": "Rok: 1962 · Réžia: Milan Vošmik",
+    "reviewed": true
+  }
+}
