@@ -1,22 +1,26 @@
-"""Run with Python 3 and yt-dlp installed. Does not publish films."""
-import json
-import subprocess
+"""Collect metadata only; never publish automatically."""
+import json, subprocess, re
 from pathlib import Path
-import re
-
-CHANNEL = "https://www.youtube.com/@Filmovaklasika/videos"
-raw = subprocess.check_output(["yt-dlp", "--flat-playlist", "--skip-download", "--dump-single-json", CHANNEL], text=True)
-data = json.loads(raw)
-rows = []
-seen = set()
-for item in data.get("entries") or []:
-    if not item:
-        continue
-    vid = item.get("id", "")
-    if not re.fullmatch(r"[A-Za-z0-9_-]{11}", vid) or vid in seen:
-        continue
-    seen.add(vid)
-    rows.append({"videoId": vid, "name": item.get("title"), "duration": item.get("duration"), "url": "https://www.youtube.com/watch?v=" + vid, "reviewed": False, "source": CHANNEL})
-out = Path(__file__).resolve().parents[1] / "catalog-candidates.json"
-out.write_text(json.dumps(rows, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
-print(f"{len(rows)} candidates saved; review required before publication.")
+sources=[
+ ("CZ","https://www.youtube.com/@Filmovaklasika/videos"),
+ ("SK","https://www.youtube.com/user/SlovakFilmInstitute/videos"),
+ ("HU","https://www.youtube.com/@NemzetiFilmintezet/videos"),
+]
+rows=[]; seen=set()
+for lang,channel in sources:
+    try:
+        data=json.loads(subprocess.check_output(["yt-dlp","--flat-playlist","--skip-download","--dump-single-json",channel],text=True,timeout=240))
+    except Exception as e:
+        print(channel, type(e).__name__); continue
+    for item in data.get("entries") or []:
+        if not item: continue
+        vid=item.get("id",""); name=item.get("title") or ""; duration=item.get("duration") or 0
+        if not re.fullmatch(r"[A-Za-z0-9_-]{11}",vid) or vid in seen: continue
+        seen.add(vid)
+        promo=bool(re.search(r"trailer|teaser|upútavka|upoutávka|ukážka|ukázka|előzetes|interjú|rozhovor|making of",name,re.I))
+        category="excluded_promo" if promo else "long_video" if duration>=2400 else "short_or_unknown"
+        rows.append(dict(videoId=vid,name=name,duration=duration,url="https://www.youtube.com/watch?v="+vid,reviewed=False,source=channel,sourceLanguage=lang,category=category))
+    print(lang, sum(x["sourceLanguage"]==lang for x in rows))
+if not rows: raise RuntimeError("No candidates retrieved")
+Path("catalog-candidates.json").write_text(json.dumps(rows,ensure_ascii=False,indent=2),encoding="utf-8")
+print(len(rows),"candidates; manual rights, language and full-length review required")
