@@ -1,8 +1,9 @@
 import json, urllib.request, urllib.parse, urllib.error, time
 from pathlib import Path
 rows=json.loads(Path("catalog.json").read_text())
-out=[]
-for row in rows:
+from concurrent.futures import ThreadPoolExecutor
+
+def check(row):
     vid=row["videoId"]
     url="https://www.youtube.com/oembed?"+urllib.parse.urlencode({"url":"https://www.youtube.com/watch?v="+vid,"format":"json"})
     item={"id":row["id"],"videoId":vid,"name":row["name"]}
@@ -20,8 +21,10 @@ for row in rows:
         def norm(s):
             return re.sub(r"[^a-z0-9]+"," ",unicodedata.normalize("NFKD",s or "").encode("ascii","ignore").decode().lower()).strip()
         item["title_match"]=bool(norm(row["name"]) and norm(row["name"]) in norm(item.get("title")))
-    out.append(item)
-    time.sleep(0.5)
+    return item
+
+with ThreadPoolExecutor(max_workers=5) as pool:
+    out=list(pool.map(check,rows))
 Path("catalog-check.json").write_text(json.dumps(out,ensure_ascii=False,indent=2))
 from collections import Counter
 print(Counter(x["status"] for x in out))
