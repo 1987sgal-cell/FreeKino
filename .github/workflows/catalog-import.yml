@@ -4,12 +4,13 @@ on:
   push:
     paths:
       - '.github/workflows/catalog-import.yml'
+      - 'tools/import_candidates.py'
 permissions:
   contents: read
 jobs:
   import:
     runs-on: ubuntu-latest
-    timeout-minutes: 10
+    timeout-minutes: 20
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
