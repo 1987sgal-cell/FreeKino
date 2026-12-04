@@ -2,6 +2,7 @@
 import json, subprocess, re
 from pathlib import Path
 sources=[
+ ("HU","https://www.youtube.com/channel/UC7BjMORV-t4J0BNnwilqqHQ/videos"),
  ("CZ","https://www.youtube.com/channel/UCv0W5cceRN1yunMx4p44OgQ/videos"),
  ("CZ","https://www.youtube.com/channel/UCYaOg_rguYLsHrz2IjlvnGQ/videos"),
  ("CZ","https://www.youtube.com/@Filmovaklasika/videos"),
@@ -22,7 +23,7 @@ for lang,channel in sources:
         seen.add(vid)
         promo=bool(re.search(r"trailer|teaser|upútavka|upoutávka|ukážka|ukázka|előzetes|interjú|rozhovor|making of",name,re.I))
         category="excluded_promo" if promo else "long_video" if duration>=2400 else "short_or_unknown"
-        audioHint="dubbed" if re.search(r"český dabing|cz dabing|česky dabov|slovenský dabing|magyar szinkron",name,re.I) else "subtitles" if re.search(r"titulky|felirat",name,re.I) else "unknown"
+        audioHint="dubbed" if re.search(r"český dabing|cz dabing|česky dabov|slovenský dabing|magyar szinkron|magyar szinkronnal",name,re.I) else "subtitles" if re.search(r"titulky|felirat",name,re.I) else "unknown"
         rows.append(dict(audioHint=audioHint,videoId=vid,name=name,duration=duration,url="https://www.youtube.com/watch?v="+vid,reviewed=False,source=channel,sourceLanguage=lang,category=category))
     print(lang, sum(x["sourceLanguage"]==lang for x in rows))
 from collections import Counter
