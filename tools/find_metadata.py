@@ -16,3 +16,6 @@ for t in catalog[:30]:
     time.sleep(1)
 Path("metadata-candidates.json").write_text(json.dumps(results,ensure_ascii=False,indent=2))
 print("Processed:",len(results))
+print("With candidates:",sum(bool(x["candidates"]) for x in results))
+for row in results:
+    print("CANDIDATE",json.dumps(row,ensure_ascii=False))
