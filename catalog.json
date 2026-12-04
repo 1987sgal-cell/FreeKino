@@ -2480,5 +2480,16 @@
     "videoId": "W95fFmFZALA",
     "description": "1979 · Celovečerný biblický film podľa Lukášovho evanjelia. Jazyková verzia z oficiálneho kanála Jesus Film. Prehrávanie na Slovensku neoverené.",
     "reviewed": true
+  },
+  {
+    "id": "jesusnet-8pF4zKFYo1w",
+    "name": "Jézus (1979)",
+    "genre": "Viera a duchovno",
+    "lang": "HU",
+    "dubbedLanguage": "HU",
+    "source": "Jesus.net",
+    "videoId": "8pF4zKFYo1w",
+    "description": "1979 · Celý film v maďarčine podľa overeného kanála Jesus.net. Príbeh podľa Lukášovho evanjelia. Prehrávanie na Slovensku neoverené.",
+    "reviewed": true
   }
 ]
