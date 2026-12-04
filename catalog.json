@@ -2458,5 +2458,27 @@
     "videoId": "qW8JvZOiERw",
     "description": "86 min · Celý film a český dabing podľa názvu videa v importe. Licencia konkrétneho videa a prehrávanie na Slovensku neoverené.",
     "reviewed": true
+  },
+  {
+    "id": "jfp-eqEBP6vyQyM",
+    "name": "Ježiš (1979)",
+    "genre": "Viera a duchovno",
+    "lang": "SK",
+    "dubbedLanguage": "SK",
+    "source": "Jesus Film Project",
+    "videoId": "eqEBP6vyQyM",
+    "description": "1979 · Celovečerný biblický film podľa Lukášovho evanjelia. Jazyková verzia z oficiálneho kanála Jesus Film. Prehrávanie na Slovensku neoverené.",
+    "reviewed": true
+  },
+  {
+    "id": "jfp-W95fFmFZALA",
+    "name": "Ježíš (1979)",
+    "genre": "Viera a duchovno",
+    "lang": "CZ",
+    "dubbedLanguage": "CZ",
+    "source": "Jesus Film Project",
+    "videoId": "W95fFmFZALA",
+    "description": "1979 · Celovečerný biblický film podľa Lukášovho evanjelia. Jazyková verzia z oficiálneho kanála Jesus Film. Prehrávanie na Slovensku neoverené.",
+    "reviewed": true
   }
 ]
