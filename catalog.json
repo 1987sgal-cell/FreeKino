@@ -1,12 +1,22 @@
 [
   {
-    "id": "nfa-krakatit-direct",
+    "id": "nfa-krakatit",
     "name": "Krakatit",
     "lang": "CZ",
     "genre": "Sci-fi",
     "source": "Filmová klasika – Národní filmový archiv",
     "description": "1948 · 97 min · Celý film na oficiálnom kanáli.",
     "videoId": "N6V02svoabw",
+    "reviewed": true
+  },
+  {
+    "id": "nfa-akce-bororo",
+    "name": "Akce Bororo",
+    "lang": "CZ",
+    "genre": "Sci-fi",
+    "source": "Filmová klasika – NFA",
+    "description": "1972 · Celý film na oficiálnom kanáli NFA.",
+    "videoId": "MeVjVRDEMEU",
     "reviewed": true
   }
 ]
